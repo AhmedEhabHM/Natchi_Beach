@@ -1,0 +1,14 @@
+
+
+/* Stronger selectors to override defaults and match Next (warning) */
+.header-membership .nav .nav-link.active,
+.header-membership .nav-pills .nav-link.active,
+.header-membership .nav-pills .show > .nav-link {
+  background-color: var(--bs-warning) !important;
+  border-color: var(--bs-warning) !important;
+  color: #fff !important;
+}
+.header-membership .progress .progress-bar,
+.header-membership .progress-bar {
+  background-color: var(--bs-warning) !important;
+}

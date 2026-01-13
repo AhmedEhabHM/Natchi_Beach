@@ -1,0 +1,45 @@
+.main-heading{
+    background: url('../img/DSC_9022-scaled.webp') no-repeat top/cover;
+    height: 50vh;
+    color: white;
+}
+.BookingResort{
+    overflow: hidden;
+
+}
+@media (min-width: 640px) {
+.main-heading{
+    height: 75vh;
+}
+}
+@media (min-width: 1024px) {
+
+}
+@media (min-width: 1280px) {
+
+}
+
+@media (min-width: 1536px) {
+}
+
+
+
+
+
+
+/* mobile booking fixes */
+@media (max-width: 576px) {
+  .BookingResort .form-select,
+  .BookingResort .form-control {
+    max-width: 100%;
+  }
+}
+
+
+/* flex-wrap layout for first slider controls */
+.BookingResort .wrap-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+.BookingResort .wrap-controls .wrap-item { flex: 0 0 auto; }
+@media (max-width: 576px) {
+  .BookingResort .wrap-controls { gap: .5rem; }
+  .BookingResort .wrap-controls .wrap-item { flex: 1 1 140px; }
+}

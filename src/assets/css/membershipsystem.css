@@ -1,0 +1,63 @@
+/* src/Membership.css
+ * Keep your original Membership.css connected; include only what's needed here.
+ */
+.MemberHero { background: url(../img/DSC02727-scaled.webp) center/cover; width: 100%; height: 70vh; }
+.MemberHero2 { background: url(../img/IMG_5190-scaled.webp) center/cover; width: 100%; height: 70vh; }
+.HeroP { width: 100%; line-height: 1.6; font-size: 1.1rem; }
+.pageRefresh { background-color: #ff681a; border-radius: 8px; padding: 12px 35px; transition: all .3s; display: inline-block; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+.pageRefresh:hover { background-color: #e55a15; transform: translateY(-2px); box-shadow: 0 4px 15px rgba(255,104,26,.4); }
+/* src/membership.css */
+/* Accent color via --wizard-accent to match the Next button */
+.wizard-container { --wizard-accent: var(--bs-primary); }
+
+/* Stepper */
+.stepper .nav-link {
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.75rem;
+  gap: .25rem;
+  user-select: none;
+}
+.stepper .nav-link .badge { background-color: var(--bs-secondary-bg); color: var(--bs-body-color); }
+.stepper .nav-link.active, .stepper .nav-link.completed { background-color: var(--wizard-accent); color: #fff; }
+.stepper .nav-link.active .label-text, .stepper .nav-link.completed .label-text { color: #fff; }
+.stepper .nav-link.disabled { background-color: var(--bs-secondary); color: #fff; opacity: .6; }
+@media (max-width: 576px) { .stepper .label-text { display: none; } }
+
+/* Progress */
+.progress { height: 0.75rem; }
+.progress .w-25 { width: 25%; } .progress .w-50 { width: 50%; } .progress .w-75 { width: 75%; } .progress .w-100 { width: 100%; }
+.progress .progress-bar { background-color: var(--wizard-accent); }
+
+/* Couples subsection */
+.subsection { border: 1px solid var(--bs-border-color, #dee2e6); border-radius: .5rem; padding: 1rem; background: var(--bs-light); }
+.subsection-title { font-weight: 600; margin-bottom: .25rem; }
+
+/* Ticket design */
+.ticket-gradient { background: linear-gradient(135deg, #ff8c00 0%, #ff6b35 50%, #ff4500 100%); box-shadow: 0 8px 32px rgba(255,140,0,.3); position: relative; }
+.ticket-gradient-overlay { position: absolute; inset: 0; background:
+  radial-gradient(circle at 20% 80%, rgba(255,255,255,.1) 0%, transparent 50%),
+  radial-gradient(circle at 80% 20%, rgba(255,255,255,.1) 0%, transparent 50%); }
+.ticket-brand { position: relative; }
+.ticket-logo-circle { width: 4rem; height: 4rem; border-radius: 50%; background: #fff; box-shadow: 0 0 0 8px rgba(255,255,255,.15); }
+.ticket-logo-circle.sm { width: 3rem; height: 3rem; }
+.ticket-logo-text { height: 2rem; width: 10rem; background: url("/natchi-beach-white-text-logo.png") center/contain no-repeat; }
+.ticket-logo-text.sm { height: 1.5rem; width: 8rem; background: url("/natchi-beach-black-text-logo.png") center/contain no-repeat; }
+
+.qr-box { width: 5rem; height: 5rem; border: 2px dashed var(--bs-secondary); border-radius: .75rem; display: flex; align-items: center; justify-content: center; background: var(--bs-light); }
+
+.barcode { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 2px; gap: 1px; width: 110px; height: 40px; align-items: end; }
+.barcode::before { content: ""; display: contents; }
+.barcode > * { display: none; }
+
+.wallet-btn { background: #000; color: #fff; border: none; border-radius: 1rem; padding: .5rem .75rem; display: flex; align-items: center; justify-content: center; }
+.wallet-icon { width: 20px; height: 20px; background: #fff; border-radius: .25rem; }
+
+.features-list { list-style: none; padding-left: 0; }
+.features-list li { position: relative; padding-left: 1.5rem; margin-bottom: .5rem; }
+.features-list li::before { content: "✓"; position: absolute; left: 0; top: 0; line-height: 1; color: #198754; font-weight: 700; }
+
+.ticket-download-btn { background-color: #ff8c00; border-color: #ff8c00; color: #fff; }
+.ticket-download-btn:hover { filter: brightness(.95); }

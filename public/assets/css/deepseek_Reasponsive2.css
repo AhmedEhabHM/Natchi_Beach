@@ -1,0 +1,850 @@
+/* ===== ENHANCED RESPONSIVE STYLES ===== */
+/* Mobile-first approach with breakpoints:
+ * Base: ≥320px (mobile-first default)
+ * Tablet: ≥768px
+ * Laptop: ≥1024px
+ * Desktop: ≥1440px
+ * Large Desktop: ≥1920px (added for very large screens)
+ */
+
+/* ----- Base Mobile Styles (applies to all screens) ----- */
+html {
+  font-size: 14px; /* Base font size for mobile */
+}
+
+body, html {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Ensure images don't overflow containers */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Improve touch targets for mobile */
+a, button {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ----- General Responsive Adjustments ----- */
+@media (max-width: 767px) {
+  /* Additional mobile-specific adjustments */
+  .container, .container-fluid {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+/* ----- Header & Navigation ----- */
+/* Mobile navigation */
+@media (max-width: 767px) {
+  .mainnav .navbar-collapse {
+    background-color: #1c1c1c;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+  
+  .mainnav .nav-link {
+    padding: 12px 0 !important;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    font-size: 1.1rem;
+  }
+  
+  .subnav-content {
+    flex-direction: column;
+    gap: 10px !important;
+    padding-left: 15px;
+  }
+  
+  .subnav-content span {
+    margin-bottom: 8px;
+  }
+  
+  /* Hamburger menu styling */
+  .navbar-toggler {
+    padding: 0.25rem 0.5rem;
+    font-size: 1.25rem;
+  }
+}
+
+/* Tablet navigation adjustments */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .mainnav .navbar-nav {
+    gap: 10px;
+  }
+  
+  .subnav-content span.d-none.d-md-inline {
+    display: none !important;
+  }
+  
+  .nav-link {
+    font-size: 0.95rem;
+    padding: 0.5rem 0.8rem !important;
+  }
+}
+
+/* Laptop navigation adjustments */
+@media (min-width: 1024px) {
+  .mainnav .navbar-nav {
+    gap: 20px;
+  }
+}
+
+/* Desktop navigation refinements */
+@media (min-width: 1440px) {
+  .mainnav .navbar-nav {
+    gap: 30px;
+  }
+  
+  .nav-link {
+    font-size: 1.1rem;
+  }
+}
+
+/* ----- Hero/Header Section ----- */
+@media (max-width: 767px) {
+  .headerSection h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .headerSection h2 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+  }
+  
+  .headerImg img {
+    height: 50vh;
+    object-fit: cover;
+  }
+  
+  .headerSection .btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .headerSection h1 {
+    font-size: 2.2rem;
+  }
+  
+  .headerSection h2 {
+    font-size: 2.5rem;
+  }
+  
+  .headerImg img {
+    height: 70vh;
+  }
+}
+
+@media (min-width: 1024px) {
+  .headerSection h1 {
+    font-size: 2.5rem;
+  }
+  
+  .headerSection h2 {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .headerSection h1 {
+    font-size: 3rem;
+  }
+  
+  .headerSection h2 {
+    font-size: 3.5rem;
+  }
+  
+  /* Limit maximum image size on large screens */
+  .headerImg img {
+    max-height: 80vh;
+  }
+}
+
+/* ----- Discover Section ----- */
+@media (max-width: 767px) {
+  .discoverSection {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 1rem;
+  }
+  
+  .discoverImgs {
+    min-width: 100%;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 1rem;
+  }
+  
+  .discoverImgs img:nth-child(1),
+  .discoverImgs img:nth-child(2),
+  .discoverImgs img:nth-child(3) {
+    grid-column: 1;
+    grid-row: auto;
+    border-radius: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .discover-title h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .discover-quote {
+    flex-direction: column;
+    text-align: center;
+    margin: 1.5rem 0;
+  }
+  
+  .discover-quote p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+  
+  .discover-button button {
+    margin-left: 0;
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .discoverImgs {
+    min-width: 100%;
+    gap: 0.8rem;
+  }
+  
+  .discoverImgs img {
+    height: 45vh;
+    max-height: 300px;
+  }
+  
+  .discover-title h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .discoverSection {
+    padding: 3rem 2rem;
+  }
+  
+  .discover-title h2 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  /* Limit image growth on very large screens */
+  .discoverImgs img {
+    max-height: 400px;
+  }
+}
+
+/* ----- Features Section ----- */
+@media (max-width: 767px) {
+  .features-container {
+    flex-direction: column;
+    padding: 2rem 1rem;
+  }
+  
+  .feature-item {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .feature-icon-container {
+    margin: 0 auto 1rem;
+  }
+  
+  .feature-text h3 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .features-container {
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  
+  .feature-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .feature-icon-container {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .features-container {
+    padding: 3rem 2rem;
+  }
+}
+
+/* ----- Beach Video Section ----- */
+@media (max-width: 767px) {
+  .beach-video-section {
+    height: 40rem;
+    padding: 2rem 1rem;
+  }
+  
+  .beach-title {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .beach-text {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .video-modal-content {
+    width: 95%;
+    height: 50vh;
+  }
+  
+  .beach-play-btn {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .beach-video-section {
+    height: 45rem;
+    padding: 3rem 2rem;
+  }
+  
+  .beach-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .beach-video-section {
+    padding: 4rem 2rem;
+  }
+  
+  .beach-title {
+    font-size: 2.5rem;
+  }
+}
+
+/* ----- Beach Experience Section ----- */
+@media (max-width: 767px) {
+  .beachExperience {
+    padding: 60px 20px;
+    margin-top: -60px;
+  }
+  
+  .sec-title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+  
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  
+  .cate-block {
+    padding: 20px 10px;
+    text-align: center;
+  }
+  
+  .cate-block__icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .cate-block__title {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  
+  .cate-block {
+    padding: 25px 15px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .beachExperience {
+    padding: 80px 40px;
+  }
+  
+  .sec-title {
+    font-size: 2.5rem;
+  }
+}
+
+/* ----- Services Section ----- */
+@media (max-width: 767px) {
+  .services-section {
+    padding: 30px 15px;
+  }
+  
+  .services-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .service-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 15px;
+  }
+  
+  .service-icon {
+    margin: 0 auto 15px;
+    width: 60px;
+    height: 60px;
+  }
+  
+  .service-content h3 {
+    font-size: 1.3rem;
+  }
+  
+  .book-now {
+    width: 100%;
+    max-width: none;
+    padding: 1rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  .services-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .services-section {
+    padding: 50px 30px;
+  }
+  
+  .services-title {
+    font-size: 3rem;
+  }
+}
+
+/* ----- Benefits Section ----- */
+@media (max-width: 767px) {
+  .benefits-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+  
+  .benefits-image {
+    min-width: 100%;
+    order: -1;
+    margin-bottom: 30px;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .benefits-list {
+    margin-top: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .benefits-container {
+    gap: 30px;
+    padding: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .benefits-container {
+    padding: 40px;
+  }
+  
+  .section-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  /* Limit image growth on very large screens */
+  .benefits-image img {
+    max-width: 600px;
+  }
+}
+
+/* ----- Offer Section ----- */
+@media (max-width: 767px) {
+  .offer-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    height: auto;
+    gap: 1.5rem;
+  }
+  
+  .offer-text p {
+    padding-left: 0;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .offer-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .offer-btn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .offer-banner {
+    padding: 30px;
+    flex-direction: row;
+    text-align: left;
+  }
+  
+  .offer-text p {
+    padding-left: 2rem;
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .offer-banner {
+    padding: 40px;
+  }
+  
+  .offer-text h2 {
+    font-size: 2.2rem;
+  }
+}
+
+/* ----- Footer ----- */
+@media (max-width: 767px) {
+  .footer {
+    padding: 40px 20px 20px;
+  }
+  
+  .footer-inner {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .footer-section {
+    min-width: 100%;
+    margin-bottom: 2rem;
+  }
+  
+  .footer-title {
+    font-size: 1.3rem;
+    margin-bottom: 1.2rem;
+  }
+  
+  .newsletter-form {
+    padding-right: 0;
+  }
+  
+  .newsletter-input {
+    padding: 0.8rem;
+    font-size: 1rem;
+  }
+  
+  .newsletter-btn {
+    padding: 0.8rem 1.2rem;
+  }
+  
+  .copyright-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    padding-top: 20px;
+  }
+  
+  .copyright-menu ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .footer-inner {
+    gap: 30px;
+    flex-wrap: wrap;
+    flex-direction: row;
+  }
+  
+  .footer-section {
+    min-width: calc(50% - 15px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer {
+    padding: 60px 40px 30px;
+  }
+  
+  .footer-inner {
+    gap: 40px;
+  }
+  
+  .footer-section {
+    min-width: calc(25% - 30px);
+  }
+}
+
+/* ----- Booking Section ----- */
+@media (max-width: 767px) {
+  .bookingSection {
+    padding: 1rem;
+    margin-bottom: 3rem;
+  }
+  
+  .bookingOverlay {
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+  }
+  
+  .bookingImgs {
+    display: none; /* Hide on mobile as requested */
+  }
+  
+  .bookingContent h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.2rem;
+  }
+  
+  .bookingContent p {
+    margin-bottom: 1.5rem;
+  }
+  
+  .booking-btn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .bookingImgs {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+    display: grid; /* Show on tablet */
+  }
+  
+  .bookingImgs img {
+    width: 80px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .bookingSection {
+    padding: 2rem;
+  }
+  
+  .bookingImgs img {
+    width: 100px;
+    height: 150px;
+  }
+}
+
+/* ----- Destination Section ----- */
+@media (max-width: 767px) {
+  .destinationSection {
+    padding: 2rem 1rem;
+  }
+  
+  .destinationSection p.main-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .destination-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .destination-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .destinationSection {
+    padding: 3rem 2rem;
+  }
+  
+  .destinationSection p.main-title {
+    font-size: 2.5rem;
+  }
+  
+  .destination-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1440px) {
+  .destination-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ----- High-resolution displays ----- */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Ensure images are crisp on retina displays */
+  .headerImg img,
+  .discoverImgs img,
+  .benefits-image img,
+  .destination-card img {
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+/* ----- Accessibility Improvements ----- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus styles for keyboard navigation */
+@media (min-width: 320px) {
+  a:focus,
+  button:focus,
+  input:focus,
+  textarea:focus,
+  select:focus {
+    outline: 2px solid #ff681a;
+    outline-offset: 2px;
+  }
+}
+
+/* Increase font size for better readability */
+@media (min-width: 1024px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* Contrast improvements for better accessibility */
+@media (max-width: 767px) {
+  .mainnav .navbar-collapse {
+    background-color: #111; /* Darker background for better contrast */
+  }
+}
+
+/* ----- Print Styles ----- */
+@media print {
+  .beach-play-btn,
+  .book-now,
+  .navbar-toggler,
+  .whatsapp-btn,
+  .scroll-top-btn,
+  .bookingImgs {
+    display: none !important;
+  }
+  
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000;
+    background: white !important;
+  }
+  
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+  
+  .headerSection,
+  .discoverSection,
+  .features-container,
+  .beachExperience,
+  .services-section,
+  .benefits-container,
+  .offer-banner,
+  .destinationSection {
+    break-inside: avoid; /* Prevent section breaks across pages */
+  }
+  
+  .footer {
+    border-top: 1pt solid #000;
+  }
+}
+
+/* ----- Very large screens (≥1920px) ----- */
+@media (min-width: 1920px) {
+  /* Container max-width for very large screens */
+  .container {
+    max-width: 1800px;
+  }
+  
+  /* Limit image growth on extra large screens */
+  .headerImg img {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  
+  .discoverImgs img {
+    max-height: 450px;
+  }
+  
+  .benefits-image img {
+    max-width: 700px;
+  }
+}
